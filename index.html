@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fylo Landing Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav
+        class="max-w-[1240px] mx-auto px-4 py-6 flex justify-between items-center"
+      >
+        <img src="images/logo.svg" alt="logo" class="w-[100px] md:w-auto" />
+        <div
+          class="flex gap-5 md:gap-10 font-medium text-[var(--DesaturatedBlue)]"
+        >
+          <a href="#">Features</a>
+          <a href="#">Team</a>
+          <a href="#">Sign In</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section
+        class="max-w-[1240px] mx-auto px-4 py-6 flex flex-col gap-10 items-center md:flex-row-reverse justify-between"
+      >
+        <div class="md:w-[45%]">
+          <img src="images/illustration-1.svg" alt="illustration-1" />
+        </div>
+        <div class="md:w-[50%] lg:w-[40%] text-center md:text-start">
+          <h1 class="font-bold text-3xl text-[var(--VeryDarkBlue)]">
+            All your files in one secure location, accessible anywhere.
+          </h1>
+          <p class="my-6 font-medium text-[var(--DesaturatedBlue:)]">
+            Fylo stores your most important files in one secure location. Access
+            them wherever you need, share and collaborate with friends, family,
+            and co-workers.
+          </p>
+          <form class="flex flex-col md:flex-row gap-4">
+            <input
+              type="email"
+              placeholder="Enter Your Email"
+              class="border border-[var(--VeryDarkBlue)] rounded-sm p-3 w-full outline-0"
+            />
+            <button
+              type="submit"
+              class="bg-[var(--BrightBlue)] text-[var(--LightGrayishBlue)] font-bold rounded-sm w-full md:w-1/2 p-3"
+            >
+              Get Started
+            </button>
+          </form>
+        </div>
+      </section>
+      <section
+        class="mt-17 py-6 px-4 bg-[url(images/bg-curve-mobile.svg)] bg-no-repeat bg-cover bg-center md:bg-[url(images/bg-curve-desktop.svg)]"
+      >
+        <div
+          class="max-w-[1240px] mx-auto py-16 px-4 flex flex-col gap-10 md:flex-row-reverse items-center justify-between"
+        >
+          <div class="lg:w-[45%]">
+            <img src="images/illustration-2.svg" alt="illustration-2" />
+          </div>
+          <div class="lg:w-[45%]">
+            <h1
+              class="text-[var( --VeryDarkBlue:)] font-bold text-center lg:text-start text-lg md:text-2xl"
+            >
+              Stay productive, wherever you are
+            </h1>
+            <p class="mt-4">
+              Never let location be an issue when accessing your files. Fylo has
+              you covered for all of your file storage needs.
+            </p>
+            <p class="mt-4">
+              Securely share files and folders with friends, family and
+              colleagues for live collaboration. No email attachments required!
+            </p>
+            <div
+              class="mt-6 flex gap-1 items-center border-b-2 border-[var(--ModerateCyan)] text-[var(--ModerateCyan)] w-[168px] mx-auto md:mx-0"
+            >
+              <a href="">See how Fylo works</a>
+              <img src="images/icon-arrow.svg" alt="icon-arrow" />
+            </div>
+            <div
+              class="shadow-lg rounded-lg rounded-lg mt-8 bg-white p-6 mx-auto md:mx-0 md:w-[380px]"
+            >
+              <img src="images/icon-quotes.svg" alt="icon-quotes" />
+              <p class="my-4 leading-relaxed text-[var(--VeryDarkBlue)]">
+                Fylo has improved our team productivity by an order of
+                magnitude. Since making the switch our team has become a
+                well-oiled collaboration machine.
+              </p>
+              <div class="flex items-center gap-3">
+                <img src="images/avatar-testimonial.jpg" alt=" avatar-testimonial" class="rounded-full w-[45px] h-[45px]">
+                <div>
+                  <h1 class="font-bold">Kyle Burton
+                    <p class="text-sm">Founder & CEo</p>
+                  </h1>
+                </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-[var(--DesaturatedBlue)]">
+        <div class="flex justify-between items-center gap-10 flex-col md:flex-row text-white p-10">
+           <div class="text-center md:w-[50%]">
+            <h1 class="text-lg font-bold mb-8">
+            Get early access today
+           </h1>
+           <p class="mb-8">It only takes a minute to sign up and our free starter tier is extremely generous. If you have any questions, our support team would be happy to help you.</p>
+          </div>
+           <div class="md:w-[45%]">
+            <form>
+              <input type="email" placeholder="example@email.com"
+              class="border boder-[var(--LightGrayishBlue)] text-[var(--LightGray)] font-bold rounded-sm w-full md:1/2 p-3 bg-white w-100px">
+              <button type="submit"
+              class="bg-[var(--BrightBlue)] text-[var(--LightGrayishBlue)] font-bold rounded-sm w-full md:w-1/2 p-3 mt-3">
+              Get Started for free</button>
+            </form>
+           </div>
+        </div>
+      </section>
+      <footer class="bg-[var(--VeryDarkBlue)]">
+        <div class="max-w-[1240px] mx-auto py-10 px-10">
+          <div>
+           <img src="images/logo copy.svg" alt="" class="text-white mb-7">
+           <p></p>
+          </div>
+        </div class= flex items-center gap-3>
+        
+      </footer>
+    </main>
+  </body>
+</html>
